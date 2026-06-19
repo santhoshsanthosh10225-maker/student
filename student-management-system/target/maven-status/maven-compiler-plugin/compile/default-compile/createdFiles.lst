@@ -1,0 +1,6 @@
+com\myproject\sms\StudentManagementSystemApplication.class
+com\myproject\sms\controller\StudentController.class
+com\myproject\sms\service\impl\StudentServiceImpl.class
+com\myproject\sms\entity\Student.class
+com\myproject\sms\repository\StudentRepository.class
+com\myproject\sms\service\StudentService.class
